@@ -1,0 +1,8 @@
+{
+ "gpu": "B200",
+ "how": "highest rate measured (`modal_app.py::ceilings`)",
+ "pi_bf16": 1650688410572122.0,
+ "pi_fp8": 3196723293248769.5,
+ "pi_attn": 1309232622061737.5,
+ "beta": 6792404112551.158
+}

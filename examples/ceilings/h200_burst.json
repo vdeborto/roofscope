@@ -1,0 +1,8 @@
+{
+ "gpu": "H200 SXM",
+ "how": "highest rate of kernels that run for at most 10 ms on a rested GPU (`modal_app.py::sweep`)",
+ "pi_bf16": 833091248446709.1,
+ "pi_fp8": 1597692192630522.5,
+ "pi_attn": 760259527680085.0,
+ "beta": 4258798361134.609
+}

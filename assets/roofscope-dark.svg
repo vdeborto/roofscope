@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="roofscope: a lens magnifying the ridge point of a roofline, with measured kernels below the roof">
+  <defs><clipPath id="rsD"><circle cx="30" cy="22" r="8.5"/></clipPath></defs>
+  <path d="M10 8V54H58" fill="none" stroke="#8d8f97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 50L30 22H58" fill="none" stroke="#e39468" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18.5" cy="47" r="3" fill="#9dc6e2"/>
+  <circle cx="41" cy="44" r="3" fill="#9dc6e2"/>
+  <circle cx="53" cy="30.5" r="3" fill="#9dc6e2"/>
+  <circle cx="30" cy="22" r="10" fill="#1c1e22"/>
+  <g clip-path="url(#rsD)"><path d="M10 50L30 22H58" fill="none" stroke="#e39468" stroke-width="7" stroke-linejoin="round"/></g>
+  <circle cx="30" cy="22" r="10" fill="none" stroke="#e8e6e1" stroke-width="3"/>
+  <path d="M37 29L43 35" stroke="#e8e6e1" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

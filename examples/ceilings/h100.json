@@ -1,0 +1,8 @@
+{
+ "gpu": "H100 SXM",
+ "how": "highest rate measured (`modal_app.py::ceilings`)",
+ "pi_bf16": 772053474341133.0,
+ "pi_fp8": 1475994931671746.2,
+ "pi_attn": 655139788935368.0,
+ "beta": 3085074892091.366
+}

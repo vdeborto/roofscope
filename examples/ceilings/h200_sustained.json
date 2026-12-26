@@ -1,0 +1,8 @@
+{
+ "gpu": "H200 SXM",
+ "how": "highest rate under a sustained load, at the 700 W power cap (`modal_app.py::sweep`)",
+ "pi_bf16": 690216188187323.2,
+ "pi_fp8": 1326769865995163.8,
+ "pi_attn": 649608404469247.8,
+ "beta": 4266270821229.252
+}

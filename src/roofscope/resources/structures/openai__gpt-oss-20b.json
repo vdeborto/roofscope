@@ -1,0 +1,672 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "vllm": "0.28.0",
+ "engine_args": {
+  "load_format": "dummy",
+  "enforce_eager": true,
+  "max_model_len": 4096,
+  "max_num_seqs": 1,
+  "gpu_memory_utilization": 0.9,
+  "limit_mm_per_prompt": {
+   "image": 0,
+   "video": 0,
+   "audio": 0
+  }
+ },
+ "num_layers": 24,
+ "layers": [
+  {
+   "index": 0,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 1,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 2,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 3,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 4,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 5,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 6,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 7,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 8,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 9,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 10,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 11,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 12,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 13,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 14,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 15,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 16,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 17,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 18,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 19,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 20,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 21,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 22,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": 127,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  },
+  {
+   "index": 23,
+   "mixer": {
+    "kind": "attention",
+    "num_heads": 64,
+    "num_kv_heads": 8,
+    "head_size": 64,
+    "head_size_v": 64,
+    "window": null,
+    "sinks": true
+   },
+   "projection_bytes": 53100160,
+   "num_experts": 32,
+   "top_k": 4,
+   "expert_bytes": 399237120,
+   "shared_bytes": 0,
+   "router_bytes": 184384,
+   "dense_bytes": 0,
+   "other_bytes": 11656
+  }
+ ],
+ "embedding_bytes": 1158266880,
+ "head_bytes": 1158266880,
+ "tied": false,
+ "labels_per_layer": [
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  },
+  {
+   "layer_other": 1,
+   "attn": 1,
+   "qkv_proj": 2,
+   "router": 1,
+   "moe": 1
+  }
+ ]
+}

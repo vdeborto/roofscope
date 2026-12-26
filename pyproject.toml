@@ -1,0 +1,75 @@
+[project]
+name = "roofscope"
+version = "0.1.0"
+description = "Roofline-based time accounting of LLM inference: every millisecond of a decoding step, booked to a model component against its roofline or to a named overhead"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND BSD-3-Clause"
+license-files = ["LICENSE", "src/roofscope/plugins/attn512/LICENSE"]
+authors = [{name = "Valentin De Bortoli"}]
+# The core (cost model, trace parsing, accounting, report) needs only these, so it runs on a
+# laptop; everything that touches a GPU is in the optional groups below and imported lazily.
+dependencies = ["huggingface_hub>=0.23", "numpy>=1.24", "pydantic>=2.6", "pyyaml>=6"]
+
+[project.optional-dependencies]
+vllm = ["vllm==0.28.0"]
+sglang = ["sglang==0.5.23"]
+modal = ["modal>=1.0"]
+dev = ["pytest>=8", "ruff>=0.6", "pyright>=1.1.380"]
+
+[project.urls]
+Repository = "https://github.com/vdeborto/roofscope"
+Book = "https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/"
+
+[project.scripts]
+roofscope = "roofscope.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+roofscope = ["resources/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 80
+target-version = "py310"
+extend-exclude = ["src/roofscope/plugins/attn512/fa_pair.py"]  # generated from FlashAttention 4's source
+
+[tool.ruff.format]
+docstring-code-format = true
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "D"]
+ignore = [
+  "E501",    # handled by ruff format; allows long URLs and formula comments
+  "E731",    # short math lambdas
+  "SIM300",  # `0 <= x` reads as math
+  "RUF001", "RUF002", "RUF003",  # math symbols in strings and docstrings
+  "D105",    # magic methods
+  "D107",    # __init__ documented on the class
+  "D205",    # allow multi-line summary lines in research docstrings
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+# Triton kernels: the loop variable of `tl.range` is part of the syntax even when unused
+"src/roofscope/plugins/moe_ws/kernel.py" = ["B007", "RUF059"]
+# Tests do not require docstrings on every test function
+"tests/**/*.py" = ["D100", "D101", "D102", "D103", "D104"]
+
+[tool.pyright]
+include = ["src/roofscope"]
+exclude = ["src/roofscope/plugins/attn512/fa_pair.py"]
+pythonVersion = "3.10"
+typeCheckingMode = "basic"
+reportMissingImports = "none"
+reportMissingModuleSource = "none"

@@ -1,0 +1,20 @@
+# The book's grid: TD (DiffusionGemma) with vLLM's own kernels, contexts 16,384 and 65,536, six repeats.
+name: book-tdstock-hi
+model:
+  id: google/diffusiongemma-26B-A4B-it
+  revision: cd40195554d3cfcb56f34b9adfb66efc790ed5b6
+  tokenizer: google/gemma-4-26B-A4B-it  # the same prompt stream for both decoders
+decoder: {mode: td, canvas: 256, denoise_steps: 14}
+data: {framing: essay}
+grid:
+  batch: [1, 2, 4, 8, 16, 32, 64]
+  context: [16384, 65536]
+  exclude: [[64, 65536]]  # does not fit in memory
+  repeats: 6
+windows: {warm: 1, profiled: 2, timed: 2}  # canvases of 15 passes
+precision: {weights: fp8}
+engine:
+  plugins: [flags, window, sampler]
+  gpu_memory_utilization: 0.75
+  args: {block_size: 64}
+hardware: {gpu: h200}

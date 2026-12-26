@@ -1,0 +1,16 @@
+# The book's grid: AR (Gemma 4 26B-A4B), contexts 16,384 and 65,536, six repeats.
+name: book-ar-hi
+model:
+  id: google/gemma-4-26B-A4B-it
+  revision: 4d7ae4984b7db7de8f8457170b3f1a419ee76d52
+  tokenizer: google/gemma-4-26B-A4B-it
+decoder: {mode: ar}
+data: {framing: essay}
+grid:
+  batch: [1, 2, 4, 8, 16, 32, 64]
+  context: [16384, 65536]
+  exclude: [[64, 65536]]  # does not fit in memory
+  repeats: 6
+windows: {warm: 976, profiled: 48, timed: 48}  # steps
+precision: {weights: fp8}
+hardware: {gpu: h200}
