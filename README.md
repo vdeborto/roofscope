@@ -67,6 +67,11 @@ H200. Run, analyse and report each one as above; the measured gain of TD over AR
 roofscope compare runs/book-td-lo/report.json runs/book-ar-lo/report.json
 ```
 
+The report compares each component with the ceilings you pass and the expert counts of the run. The
+book's *complete roofline* also counts kernel launches and activations, and uses a fitted routing law;
+roofscope does not compute it, so the efficiencies of the report differ from those of the book's
+chapter on optimised kernels.
+
 `examples/ceilings` holds the measured rates of the H200 (`burst` for kernels of a few
 milliseconds, `sustained` at the power cap), the H100 and the B200.
 
