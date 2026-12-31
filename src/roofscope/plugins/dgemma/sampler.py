@@ -21,7 +21,7 @@ Limitation: the step returns no scaled logits, so requests that ask for log-prob
 supported with this patch (roofscope never asks for them).
 
 Book: Decoding at the Ridge, Engine defects:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/engine-defects/
+https://vdeborto.github.io/notes/block-diffusion-rooflines/engine-defects/
 """
 
 from __future__ import annotations

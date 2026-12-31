@@ -23,7 +23,7 @@ No host work runs between steps, so the recorder does not disturb asynchronous s
 kernels are named `_rs_routing_*`, so the analysis can subtract their time.
 
 Book: Decoding at the Ridge, Measured inputs, Measured expert routing:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/measured-inputs/#eff-routing
+https://vdeborto.github.io/notes/block-diffusion-rooflines/measured-inputs/#eff-routing
 """
 
 from __future__ import annotations

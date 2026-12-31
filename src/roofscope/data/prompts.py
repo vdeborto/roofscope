@@ -16,7 +16,7 @@ Workloads (`SOURCES`):
 Framings (`framer`): raw, bos, chat, chatlong, essay (the book's), conversation, code.
 
 Book: Decoding at the Ridge, Measuring a step, Profiling a step:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/measuring-a-step/#stack-pipeline
+https://vdeborto.github.io/notes/block-diffusion-rooflines/measuring-a-step/#stack-pipeline
 """
 
 from __future__ import annotations

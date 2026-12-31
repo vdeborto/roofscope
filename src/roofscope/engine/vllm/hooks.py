@@ -18,7 +18,7 @@ Labels (Gemma 4 / DiffusionGemma module names in vLLM; see LABEL_RULES):
     step                the rest of the engine step (input preparation, bookkeeping)
 
 Book: Decoding at the Ridge, Measuring a step, Labelling kernels:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/measuring-a-step/#stack-labels
+https://vdeborto.github.io/notes/block-diffusion-rooflines/measuring-a-step/#stack-labels
 """
 
 from __future__ import annotations

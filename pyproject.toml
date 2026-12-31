@@ -19,7 +19,7 @@ dev = ["pytest>=8", "ruff>=0.6", "pyright>=1.1.380"]
 
 [project.urls]
 Repository = "https://github.com/vdeborto/roofscope"
-Book = "https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/"
+Book = "https://vdeborto.github.io/notes/block-diffusion-rooflines/"
 
 [project.scripts]
 roofscope = "roofscope.cli:main"

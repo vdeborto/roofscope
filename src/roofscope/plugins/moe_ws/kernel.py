@@ -20,7 +20,7 @@ up rows are padded to 768 and interleaved in blocks of G once, at load time, so 
 `install.py`).
 
 Book: Decoding at the Ridge, Kernel design, MoE kernel:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/kernel-design/#kern-experts
+https://vdeborto.github.io/notes/block-diffusion-rooflines/kernel-design/#kern-experts
 """
 
 from __future__ import annotations

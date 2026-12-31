@@ -6,7 +6,7 @@
 </p>
 <h1 align="center">roofscope</h1>
 <p align="center">Roofline-based time accounting of LLM inference.<br>
-The measurement library of <a href="https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/"><b>Decoding at the Ridge</b></a>.</p>
+The measurement library of <a href="https://vdeborto.github.io/notes/block-diffusion-rooflines/"><b>Decoding at the Ridge</b></a>.</p>
 
 A kernel with $F$ FLOPs and $Q$ bytes of memory traffic cannot finish faster than
 $\max(F/\pi, Q/\beta)$, with $\pi$ the compute rate and $\beta$ the memory bandwidth of the GPU. A

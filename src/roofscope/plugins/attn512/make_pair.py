@@ -12,7 +12,7 @@ vLLM 0.28.0 wheel and writes `fa_pair.py` next to this file; run it in the GPU i
 `python -m roofscope.plugins.attn512.make_pair`.
 
 Book: Decoding at the Ridge, Kernel design, Global attention kernel:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/kernel-design/#kern-attention
+https://vdeborto.github.io/notes/block-diffusion-rooflines/kernel-design/#kern-attention
 """
 
 from __future__ import annotations

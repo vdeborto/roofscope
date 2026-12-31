@@ -15,7 +15,7 @@ attention sinks, ALiBi, mask_mod or returned LSE; and max_seqlen_q >= MIN_Q (can
 Call after `import vllm`, before the engine is built (same place as the other runtime fixes).
 
 Book: Decoding at the Ridge, Kernel design, Global attention kernel:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/kernel-design/#kern-attention
+https://vdeborto.github.io/notes/block-diffusion-rooflines/kernel-design/#kern-attention
 """
 
 from __future__ import annotations

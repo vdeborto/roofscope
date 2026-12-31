@@ -12,7 +12,7 @@ fix can be switched on alone, so that its effect is measured before and after. `
 the original files back.
 
 Book: Decoding at the Ridge, Engine defects:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/engine-defects/
+https://vdeborto.github.io/notes/block-diffusion-rooflines/engine-defects/
 """
 
 from __future__ import annotations

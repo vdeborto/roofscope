@@ -31,7 +31,7 @@ Run in the GPU image: `python -m roofscope.measure.ceilings [bw|gemm|attn|shapes
 last line printed is `RESULT <json>`.
 
 Book: Decoding at the Ridge, Measured inputs, Empirical ceilings:
-https://vdeborto.github.io/notes/block-diffusion-rooflines-6f924020/measured-inputs/#eff-ceilings
+https://vdeborto.github.io/notes/block-diffusion-rooflines/measured-inputs/#eff-ceilings
 """
 
 from __future__ import annotations
